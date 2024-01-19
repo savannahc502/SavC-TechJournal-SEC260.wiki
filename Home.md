@@ -7,3 +7,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 # Week 1: Web Foundation
 
 [[HTTP Review and Web Foundation]]
+
+[[Simple Web Server and Page CentOS]]
