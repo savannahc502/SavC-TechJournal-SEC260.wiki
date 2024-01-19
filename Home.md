@@ -1,7 +1,7 @@
 # SEC-260 Welcome
 Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes from Champlain College's SEC-260 class. Some material may be copied from my notes, textbooks, online sources, and Champlain College's materials. **Copying from this or any of my wikis is discouraged due to your risk of committing plagiarism and copyright issues.** 
 
-Class Notes Link (Private): https://docs.google.com/document/d/1C0OU_0W3GuXr7HGvnfL_4J1Qwt9RCr5WGiJl6JoyGgM/edit?usp=sharing
+[Class Notes Link (Private)](https://docs.google.com/document/d/1C0OU_0W3GuXr7HGvnfL_4J1Qwt9RCr5WGiJl6JoyGgM/edit?usp=sharing)
 
 ***
 # Week 1: Web Foundation
