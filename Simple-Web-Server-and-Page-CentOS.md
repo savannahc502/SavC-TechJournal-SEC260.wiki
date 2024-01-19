@@ -50,3 +50,5 @@ Browser Navigation result:
 
 ***
 Use https://www.w3schools.com/html/ to do more custom tags
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/a6fe590c-b874-4936-a1e6-21808ae70360)
