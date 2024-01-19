@@ -24,9 +24,11 @@ Adding New Pages:
 - `vi index.html`
 
 Put in the following html script: 
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/b4437a1c-037d-465b-bbd4-0cea06990355)
 
 Output in browser will be:
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/2065270e-0ee0-400c-85d7-2a33b351a284)
 
 ***
@@ -38,28 +40,13 @@ Adding PHP
 
 Edit index.html with the following content:
 
-```
-<?php
-
-     echo("<p>Some server side code here</p> <br>"); 
-    // Variables start with $
-    $var1 = "Your Name";
-    $var2 = "First Page";
-
-?>
-
-<html>
- <head>
-   <title>
-       <?php  echo $var2;  ?>
-   </title>
- </head>
- <body>
-   First Page of <?php echo $var1;  ?>
- </body>
-</html>
-```
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/e34b4296-2cfb-444b-ba33-f908983e92c3)
 - Changing the extension: `mv index.html index.php`
+
+Browser Navigation result: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/2d3e69f2-4671-47cc-998d-64ff77936a12)
+
 
 ***
 Use https://www.w3schools.com/html/ to do more custom tags
