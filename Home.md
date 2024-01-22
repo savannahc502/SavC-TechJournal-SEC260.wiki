@@ -9,3 +9,6 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[HTTP Review and Web Foundation]]
 
 [[Simple Web Server and Page CentOS]]
+
+[[Week 1 Reading: Overview of HTTP]]
+
