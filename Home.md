@@ -12,3 +12,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Week 1 Reading: Overview of HTTP]]
 
+# Week 2: Web Resources
+
+[[HTML Links and URL Lab]]
+
