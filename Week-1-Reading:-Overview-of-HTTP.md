@@ -62,3 +62,47 @@ _**Web Pages Can Consist of Multiple Objects**_
 
 ***
 # Messages
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/0ba4b4fa-7d1d-4bd2-9550-a43cd8b288f6)
+* HTTP messages have three parts: Start line, header fields, and the body
+  - Start line indicates typed of request/response
+  - Header fields have name and value separated by a colon 
+  - Body holds other data needed 
+* Examples and more notes: https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-13-and-14-Preview%3A-HTTP 
+
+***
+# Connections 
+* HTTP is a simple application layer protocol. The network communication is left to TCP/IP, the reliable Internet transport protocol. 
+  - TCP has error-free data transportation, in-order delivery, and unsegmented data stream 
+* HTTP is layered OVER TCP. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/947f8229-4f42-471a-a2ee-c5c14cf0e900)
+
+## Connections, IP Addresses, and Port Numbers
+* TCP/IP connection must be established before HTTP client 
+  - Requires the IP address of the server and the TCP port numbers of the software running on the server 
+    - This information comes form the URL
+    - The host name can be translated to an IP via the DNS 
+    - Default server port is 80, which is absent from URLs
+
+Steps from textbook: 
+1. The browser extracts the server’s hostname from the URL. 
+2. The browser converts the server’s hostname into the server’s IP address. 
+3. The browser extracts the port number (if any) from the URL.
+4. The browser establishes a TCP connection with the web server.
+5. The browser sends an HTTP request message to the server.
+6. The server sends an HTTP response back to the browser.
+7. The connection is closed, and the browser displays the document.
+
+You can use Telnet to test this out via text lines 
+
+***
+# Protocol Versions
+* HTTP/0.9, HTTP/1.0, HTTP/1.0+, HTTP/1.1, HTTP-NG (HTTP/2.0)
+
+***
+# Architectural Components of the Web
+* Proxy sits between client and server to be a middle man for incoming HTTP requests
+* Web cache/Caching proxy is a proxy server that keeps stock of popular requested documents 
+* Gateways are intermediaries to filter traffic, like a firewall. Often convert hTTP traffic to another protocol 
+* Tunnels are HTTP applications that "blindly relay raw data between two connections"
+* Agents make HTTP requests for the user, like web browsers 
