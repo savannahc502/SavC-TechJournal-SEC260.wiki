@@ -4,7 +4,8 @@ _**Scope:**_ Apache, which uses HTTPD, listens on port 80 -- this is why browser
 * The lab tasked me to research how to make the necessary configuration changes. 
   - Resource found: https://monovm.com/blog/changing-the-apache-port-in-centos/
 
-Procedure: 
+***
+
 * As a privileged user or root, run `vi /etc/httpd/conf/httpd.conf`
 * Scroll to where it says "Listen 80" > "Listen 8008" 
   - Save the change
