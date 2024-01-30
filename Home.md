@@ -25,3 +25,4 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 # Week 3: GET and POST
 
 [[GET & POST Capture Lab]]
+* [[Personal Notes: ChatGPT Answers the Difference between GET and POST]]
