@@ -1,4 +1,4 @@
-Below is a direct copy of the answer CHATGPT provided to "Difference between GET and POST." The citation follows and so does the direct answer.
+Below is a direct copy of the answer CHATGPT provided to "Difference between GET and POST." The citation follows and so does the direct answer. This is simply for studying purposes and is not intended to be used for submission of any academic work. Please be aware of plagiarism. 
 ***
 OpenAI. "Difference Between GET and POST." ChatGPT Conversation, 30 Jan. 2024, https://chat.openai.com
 *** 
