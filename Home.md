@@ -21,3 +21,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[HTTP Headers Lab]]
 
 [[Telnet, NC, CURL and HTTP Lab]]
+
+# Week 3: GET and POST
+
+[[GET & POST Capture Lab]]
