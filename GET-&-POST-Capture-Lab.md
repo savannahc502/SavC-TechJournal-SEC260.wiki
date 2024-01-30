@@ -33,3 +33,11 @@
 ***
 # Burpsuite in Kali POST 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/0752736f-3357-4405-b2c0-b23ef7017f55)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/61f74408-ea55-4358-9871-b10fb13ae6d3)
+* Now alter your code and change the delivery method to POST in your form. Also receive the data with POST in form1action.php
+* Utilize burp application and browser to repeat the GET steps for POST method. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/747cb374-e18c-4c89-b444-34f97876e9f5)
+* Screenshot of browser's POST request with the parameters shown in burp application
