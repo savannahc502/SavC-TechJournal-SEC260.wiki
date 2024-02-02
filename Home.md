@@ -31,3 +31,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[Quiz 1 Topics: HTTP Basics]]
 
 [[TLS Capture and Decode Class Activity]]
+
+[[TLS Assignment and TLS Handshake Diagram]]
