@@ -29,3 +29,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 * [HTTP, HTTP, GET, POST and More Notes from NET215](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-13-15%3A-HTTP-and-HTTPS)
 
 [[Quiz 1 Topics: HTTP Basics]]
+
+[[TLS Capture and Decode Class Activity]]
