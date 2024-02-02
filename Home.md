@@ -27,3 +27,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[GET & POST Capture Lab]]
 * [[Personal Notes: ChatGPT Answers the Difference between GET and POST]]
 * [HTTP, HTTP, GET, POST and More Notes from NET215](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki/Week-13-15%3A-HTTP-and-HTTPS)
+
+[[Quiz 1 Topics: HTTP Basics]]
