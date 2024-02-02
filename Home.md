@@ -22,7 +22,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Telnet, NC, CURL and HTTP Lab]]
 
-# Week 3: GET and POST
+# Week 3: GET and POST + TLS Handshake
 
 [[GET & POST Capture Lab]]
 * [[Personal Notes: ChatGPT Answers the Difference between GET and POST]]
