@@ -33,3 +33,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[TLS Capture and Decode Class Activity]]
 
 [[TLS Handshake Diagram]]
+
+[[Week 3 Reading: Secure HTTP]]
