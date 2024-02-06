@@ -39,4 +39,4 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 # Week 4: Certificates
 
 [[Certificate Authority Lab]]
-* [[Cert Authority Lab Prep]]
+* [[Cert Authority Lab Prep: Diagram of Private CA Setup]]
