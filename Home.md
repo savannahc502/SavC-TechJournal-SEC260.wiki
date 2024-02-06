@@ -35,3 +35,8 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[TLS Handshake Diagram]]
 
 [[Week 3 Reading: Secure HTTP]]
+
+# Week 4: Certificates
+
+[[Certificate Authority Lab]]
+* [[Cert Authority Lab Prep]]
