@@ -47,6 +47,77 @@ Notes from Chapter 14: Secure HTTP
 
 ***
 # Symmetric-Key Cryptography 
-* "Many digital cipher algorithms are called symmetric-key ciphers, because they use the same key value for encoding as they do for decoding" 
+* "Many digital cipher algorithms are called symmetric-key ciphers, because they use the same key value for encoding as they do for decoding" (Gourley) 
   - Both sender and receiver need the same key 
-    - Examples of sy
+    - Examples: DES, Triple-DES, RC2, and RC4 
+
+## Key Length and Enumeration Attacks
+* Trying all key values by brute force is called an `enumeration attack`
+* Longer the key, the longer a computer takes to brute force attack
+
+## Establishing Shared Keys
+* Disadvantage: symmetric-key ciphers have to be shared with both the sender and receiver 
+  - Also different symmetric key pairs for each person you talk to.
+    - Admin nightmare 
+  - No authentication
+
+***
+# Public-Key Cryptography 
+* Private/Public Key pairs are more secure, and everyone can use the same public key for a particular host 
+* Keys are often encrypted to protect messages, often with RSA algorithms 
+* "Asymmetric, public-key cryptography is nifty, because anyone can send secure messages to a public server, just by knowing its public key" (Gourley) 
+
+"it is common to use public-key cryptography to conveniently set up secure communication between nodes but then to use that secure channel to generate and communicate a temporary, random symmetric key to encrypt the rest of the data through faster, symmetric cryptography."(Gourley)
+
+***
+# Digital Signatures 
+
+* Cryptography can be used for symmetric encryption keys, asymmetric encryption keys, and signing messages aka digital signatures. 
+  - Signatures prove authenticity of author -- only the author can create checksums that is then decoded with a matching public one
+  - Prove integrity of data -- tampered data will have a different checksum than the original one 
+
+Public/Private key pairs are often done to accomplish this. See [Week 4: Digital Certificates](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki#week-4-certificates) to learn more about its implications with Digital Certificates
+
+***
+# Digital Certificates
+* Digital certificates have a set of information about a server that is digitally signed by an official certificate authority (CA). 
+  - Information includes: subject name, dates, issuer, and digital signature of issuer 
+* No standard for digital certificates, but most use the X.509 v3 certificate structure 
+
+"When you establish a secure web transaction through HTTPS, modern browsers automatically fetch the digital certificate for the server being connected to. If the server does not have a certificate, the secure connection fails... When the browser receives the certificate, it checks the signing authority. If it is a public, well-respected signing authority, the browser will already know its public key (browsers ship with certificates of many signing authorities preinstalled), so it can verify the signature... If the signing authority is unknown, the browser isn’t sure if it should trust the signing authority and usually displays a dialog box for the user to read and see if he trusts the signer. The signer might be the local IT department, or a software vendor" (Gourley). 
+
+***
+# HTTPS: The Details 
+* HTTPS is HTTP over a secure transport layer, like SSL or TLS (which are very similar and often referred to as interchangeable terms) 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/9e699f11-c7b8-4f41-ba08-756306140cb4)
+
+## HTTPS Schemes 
+* http scheme = port 80 default, http commands 
+* https = port 443 default, handshakes with server before http commands with SSL security parameters 
+  - SSL traffic is binary and is carried on a different port than http, usually port 443
+
+## SSL: Secure Transport Setup 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/369e8ba7-f21f-4e58-b760-45cd8f1d1962)
+* One TCP connection is established, the server initiates the SSL layer and negotiates the cryptographic parameters and the exchanging of keys with a SSL Handshake. When the handshake is done, the request messages are sent
+
+## SSL Handshake 
+During the handshake, the client and server: 
+* "Exchange protocol version numbers
+* Select a cipher that each side knows
+* Authenticate the identity of each side
+* Generate temporary session keys to encrypt the channel" (Gourley).
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/5072dd54-7643-4335-a6f4-92517a5d42f3)
+* HTTPS certificates are X.509 certificates with site information
+
+## OpenSSL
+OpenSSL is the most popular open-source tool for SSL/TLS key exchanges and certificate creations 
+
+[OpenSSL Lab](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/Certificate-Authority-Lab)
+
+## Tunneling Secure Traffic Through Proxies
+"Clients often use web proxy servers to access web servers on their behalf... The proxy is the only device permitted by the firewall routers to exchange HTTP traffic, and it may employ virus checking or other content controls" (Gourley).
+* This posses an issue because once encryption occurs, the proxy will not be able to read the HTTP header and direct the packet to the correct location
+  - This is where HTTPS with proxies need to utilize additional methods, like an HTTPS SSL tunneling protocol or CONNECT 
