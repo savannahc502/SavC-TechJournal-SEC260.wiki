@@ -26,7 +26,8 @@ sudo systemctl reload firewalld
 sudo systemctl reload httpd
 ```
 
-![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/14cb3a19-f07b-4f8b-9cef-3183c628229b)
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/bbb3d2e7-171f-4c67-8158-6f5fa8b4fb58)
+
 
 # Browse to your server using HTTPS - You should have success
 
