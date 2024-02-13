@@ -29,3 +29,6 @@ sudo systemctl reload httpd
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/14cb3a19-f07b-4f8b-9cef-3183c628229b)
 
 # Browse to your server using HTTPS - You should have success
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/20bdf23e-4fcd-4e27-890c-94abf6c81ccb)
+* Must be using port 80 for this to work
