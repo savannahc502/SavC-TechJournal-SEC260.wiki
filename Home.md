@@ -39,3 +39,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 # Week 4: Certificates
 
 [[Certificate Authority Lab]]
+
+# Week 5: Hashes and Digital Certs
+
+[[Configuring Apache for HTTPS Class Activity]]
