@@ -45,3 +45,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[Configuring Apache for HTTPS Class Activity]]
 
 [[Decrypting TLS in Wireshark]]
+
+# Week 6: MiTM
+
+[[MiTM Proxy Class Activity]]
