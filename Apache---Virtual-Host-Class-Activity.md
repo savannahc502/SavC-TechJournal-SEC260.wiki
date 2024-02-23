@@ -61,7 +61,7 @@ Editing Host File
 * You can do update the DNS names in the local Hosts file:
   - On Kali: Edit the /etc/hosts file
   - On Windows: C:\Windows\System32\drivers\etc\hosts
-    - Keep getting error when attempting to edit the windows file 
+    - Keep getting error when attempting to edit the windows file, but you don't actually need it since it is not in the scope of the assignment
 
 Add the following at the end (server IP) (default is port 80)
 ```
