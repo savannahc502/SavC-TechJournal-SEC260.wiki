@@ -51,3 +51,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[MiTM Proxy Class Activity]]
 
 [[Apache - Virtual Host Class Activity]]
+
+[[Client and Server Side Input Validation]]
