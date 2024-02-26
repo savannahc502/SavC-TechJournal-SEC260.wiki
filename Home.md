@@ -53,3 +53,4 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[Apache - Virtual Host Class Activity]]
 
 [[Client and Server Side Input Validation]]
+* [[Data Validation by Hannelore Sanokklis @Hsanokklis]]
