@@ -54,3 +54,5 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Client and Server Side Input Validation]]
 * [[Data Validation Notes by Hannelore Sanokklis @Hsanokklis]]
+
+# Week 7: 
