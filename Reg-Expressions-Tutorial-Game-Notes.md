@@ -1,5 +1,5 @@
 Website: https://regexcrossword.com/
-* Attempting tutorial and Puzzles 1-5 
+* Attempting Tutorial 
 
 ***
 Tutorial Rules: 
