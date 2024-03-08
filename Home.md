@@ -57,3 +57,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 # Week 7: Hardening 
 [[Basic Apache Hardening Lab]]
+
+# Week 8: Mod Security 
+
+[[Reg Expressions Game Notes]]
