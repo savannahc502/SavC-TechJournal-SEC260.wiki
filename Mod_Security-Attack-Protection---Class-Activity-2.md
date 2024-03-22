@@ -50,4 +50,6 @@ sudo apt install telnet
 ```
 
 Use telnet to the web server and attempt to load the page, but also include a <script> in the GET page request parameter.
-* Make sure that `Listen 80` is not commented out in the `/etc/httpd/conf/httpd.conf` configuration 
+* Make sure that `Listen 80` is not commented out in the `/etc/httpd/conf/httpd.conf` configuration. Run `sudo systemctl restart httpd` after any configuration change! 
+
+
