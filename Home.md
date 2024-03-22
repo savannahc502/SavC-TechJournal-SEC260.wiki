@@ -64,3 +64,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 * [[Reg Expressions Puzzle Notes]]
 
 [[Apache Mod_Security Configuration Class Activity 1]]
+
+[[Mod_Security Attack Protection - Class Activity 2]]
+
+[[Apache Mod_Evasive Lab]]
