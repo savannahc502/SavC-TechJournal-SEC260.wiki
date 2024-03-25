@@ -32,7 +32,7 @@ ls -al /etc/httpd/conf.d/mod_evasive.conf
 * We now want to check that mod_evasive's configuration file was actually installed during the Raven EPEL installation
   - Installation File: /etc/httpd/conf.d/mod_evasive.conf 
 
-Expected Output: `-rw-r--r-- 1 root root 3473 Jul 21 01:41 /etc/httpd/conf.d/mod_evasive.conf `
+Expected Output: `-rw-r--r-- 1 root root 3473 Jul 21 01:41 /etc/httpd/conf.d/mod_evasive.conf`
 
 ***
 
