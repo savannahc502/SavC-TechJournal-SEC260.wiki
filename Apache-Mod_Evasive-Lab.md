@@ -13,6 +13,7 @@ If any of the above conditions are met, a 403 response is sent and the IP addres
 # Step 1: Installing mod_evasive
 
 ```
+sudo yum install epel-release
 sudo dnf install https://pkgs.dyn.su/el8/base/x86_64/raven-release-1.0-1.el8.noarch.rpm 
 ```
 * Install the `EPEL (Extra Packages for Enterprise Linux)`. This is a dependency for mod_evasive. 
