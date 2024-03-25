@@ -96,5 +96,9 @@ mod_evasive can be easily customized through the mod_evasive.conf configuration 
 
 A screenshot of the mod_evasive.conf file: 
 
+<img width="348" alt="image" src="https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/4bb3270d-9aca-48f7-a63e-ecec1ffaf1b0">
+
 ***
 403 message from Google Chrome Developer Mode (F12): 
+
+<img width="959" alt="image" src="https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/29f0c58a-3646-4910-a80b-3a2274c3469a">
