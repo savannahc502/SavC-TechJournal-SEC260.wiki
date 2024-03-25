@@ -86,3 +86,12 @@ HTTP/1.1 403 Forbidden
 
 ***
 # Step 4: Customizing mod_evasive
+mod_evasive can be easily customized through the mod_evasive.conf configuration file. Settings found in /etc/httpd/conf.d/mod_evasive.conf
+
+1. DOSPageCount: DOSPageCount sets a threshold of how many times a client IP can load a single page during the DOSPageInterval.The default page count is 2. 
+* Change the DOSPageInterval from 1 second to 20 seconds
+* Restart httpd
+* From your workstation, refresh your page multiple times.  You should receive a Forbidden (403) after 2 reloads.
+* It will only Blacklist your IP for 10 seconds (the DOSBlockingPeriod)
+
+403 message from Google Chrome Developer Mode (F12): 
