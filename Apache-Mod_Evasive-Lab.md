@@ -94,4 +94,7 @@ mod_evasive can be easily customized through the mod_evasive.conf configuration 
 * From your workstation, refresh your page multiple times.  You should receive a Forbidden (403) after 2 reloads.
 * It will only Blacklist your IP for 10 seconds (the DOSBlockingPeriod)
 
+A screenshot of the mod_evasive.conf file: 
+
+***
 403 message from Google Chrome Developer Mode (F12): 
