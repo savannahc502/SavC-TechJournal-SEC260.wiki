@@ -34,6 +34,8 @@ ls -al /etc/httpd/conf.d/mod_evasive.conf
 
 Expected Output: `-rw-r--r-- 1 root root 3473 Jul 21 01:41 /etc/httpd/conf.d/mod_evasive.conf`
 
+<img width="402" alt="image" src="https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/20077dec-b67e-4403-847d-b257ba6a38bb">
+
 ***
 
 ```
@@ -59,6 +61,10 @@ yum install -y perl
 * This should be installed in the following location: `/usr/share/doc/mod_evasive/test.pl`
 * "By default, the test script requests the same page from your Apache web server 100 times in a row to trigger mod_evasive"
 
+```
+sudo perl /usr/share/doc/mod_evasive/test.pl
+```
+
 Output similar to:
 ```
 HTTP/1.1 403 Forbidden
@@ -69,6 +75,11 @@ HTTP/1.1 403 Forbidden
 ...
 ```
 * The script makes 100 requests to your web server. the 403 response code indicates access is denied by the web server.
+
+## Step 3 Troubleshooting
+"NOTE: If you are receiving 400 Bad Requests - that may be because the Apache server is expecting a host header.  The test.pl script may have an issue on some versions of Apache due to Carriage Return/New line syntax.  Changing “/n/n” in script to “/r/n/r/n” should fix it. Can also update to HTTP/1.1 by adding Host Header to HTTP request in script “...HTTP/1.1\r\nHost:test.co\r\n\r\n”" 
+
+
 
 ***
 # Step 4: Customizing mod_evasive
