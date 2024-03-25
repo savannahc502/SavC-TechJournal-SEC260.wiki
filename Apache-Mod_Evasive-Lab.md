@@ -80,6 +80,7 @@ HTTP/1.1 403 Forbidden
 "NOTE: If you are receiving 400 Bad Requests - that may be because the Apache server is expecting a host header.  The test.pl script may have an issue on some versions of Apache due to Carriage Return/New line syntax.  Changing “/n/n” in script to “/r/n/r/n” should fix it. Can also update to HTTP/1.1 by adding Host Header to HTTP request in script “...HTTP/1.1\r\nHost:test.co\r\n\r\n”" 
 
 <img width="335" alt="image" src="https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/7e6c8a7c-5e7c-466f-adc2-6d9d77483f98">
+* Not pictured here, but make sure to change the IP PeerAddr to the web server you're testing the script on (in my case 10.0.17.103)
 
 <img width="329" alt="image" src="https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/1c944c30-1228-419a-adb8-d9c0ce1f7d01">
 
