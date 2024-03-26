@@ -27,5 +27,6 @@ Create a basic php file and access it from the web browser (changing index.html 
 # PHP Shell
 We previously practiced using GET parameters with PHP in [this lab](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/GET-%26-POST-Capture-Lab). In PHP, system() function will run system commands within the ( ) e.g.
 
+
 Create a PHP file and see if you can execute "cat /etc/passwd" through your php file. Remember - you can't send "spaces" through a URL, so need to use %encoding. Then, try other commands. 
 
