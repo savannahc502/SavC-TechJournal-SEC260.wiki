@@ -79,7 +79,7 @@ Scanning tools may look for php files with common functions like system() and ex
 * Use `&` to join multiple GET parameters 
 
 ```
-<?PHP
+<?php
 echo("This is Savannah's Sneaky Script "); 
 
 $command1 = $_GET["cmm"];
