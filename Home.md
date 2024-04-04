@@ -74,3 +74,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[Quiz 2 Study Guide: Terms]]
 
 [[PHP Shell Lab]]
+
+# Week 11: XSS Activity
+
+[[Reflective and Stored XSS Class Activity]]
