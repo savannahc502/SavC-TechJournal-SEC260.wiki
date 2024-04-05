@@ -27,3 +27,14 @@ Resources:
 * https://www.washington.edu/accesscomputing/webd2/student/unit5/module2/lesson1.html
 * https://www.w3schools.com/howto/howto_js_alert.asp
 * https://stackoverflow.com/questions/42285655/pop-up-alert-on-image-click  
+
+***
+# Breif Explanations of Reflective XSS and Stored XSS
+
+Reflective XSS: 
+* Reflective XSS occurs when a cross-site scripting attack uses a script or malicious code that is injected into a usually trusted website, typically via URL. For example, a user may click on a link for a website they normally traverse to that was sent or posted by an attacker that includes malicious code that will infect those who use it by inserting the code into the web application transaction. So when the victim clicks on the link with malicious code, and the code is then executed and sent back in the web application response, the user has now triggered an XSS attack. This can easily be prevented if web applications secure themselves from unwanted input and queries that contain such scripts. 
+* [Resource](https://www.veracode.com/security/reflected-xss#:~:text=Reflected%20XSS%20is%20a%20kind,the%20website%20they%20are%20visiting.)
+
+Stored XSS: 
+* While reflective XSS is code that is typically executed on a server via URL script injection and then reflects back on the user, Stored XSS attacks the user's browser. This can occur when the application that your browser is accessing allows for user input (like message boards and social media) and then the browser stores that user input. If some of that stored user input contains malicious code, then when the content is loaded the attached malicious code will be executed. This is very dangerous since a user only has to traverse a website to be vulnerable. 
+* [Resource](https://brightsec.com/blog/stored-xss/#:~:text=XSS%20is%20an%20attack%20technique,code%20on%20the%20application%20server.)
