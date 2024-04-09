@@ -78,3 +78,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 # Week 11: XSS Activity
 
 [[Reflective and Stored XSS Class Activity]]
+
+# Week 12: XSS, XSRF and Path Traversal
+
+[[OWASP Class Lab 2 - Gruyere]]
