@@ -55,13 +55,16 @@ Next I made an account so that I could post snippets to the website.
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/32950521-e1ac-4467-87c5-a9f2b7b8de73)
 * Add the delete snippet link to the homepage link, and when people visit it they will be exploited. 
-* `https://google-gruyere.appspot.com/521647608288988152486681939475722202861/..%2fsecret.txt`
+
 
 ***
 # Challenge 3 - Information Disclosure by Path Traversal
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/8664e16f-db7a-4e73-8319-b649f3a18dcd)
-* 
+* `https://google-gruyere.appspot.com/521647608288988152486681939475722202861/..%2fsecret.txt`
+- https://www.w3schools.com/tags/ref_urlencode.ASP 
+  - %2f will replace the "/" so that chrome does not automatically exclude the "../" 
+  - "../" is a way to navigate up in the directory path by two. I found the need directory elevation by testing from zero "." and moving up in count. 
 
 ***
 # Challenge 4 - Data Tampering by Path Traversal
