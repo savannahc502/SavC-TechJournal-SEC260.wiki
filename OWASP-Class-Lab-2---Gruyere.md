@@ -40,11 +40,20 @@ Next I made an account so that I could post snippets to the website.
 "You can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile."
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/87e0acfe-8e4c-41de-a169-e5200ef0a327)
-* In the profile settings and the color choice, type `purple' onload='alert(here we go)' onmouseover='alert(here we go go)`
+* In the profile settings and the color choice, type `purple' onload='alert("here we go")' onmouseover='alert("here we go go")`
 
 
 ***
 # Challenge 2 - XSRF
+
+"The goal here is to find a way to perform an account changing action on behalf of a logged in Gruyere user without their knowledge. Assume you can get them to visit a web page under your control."
+* Cross-Site Request Forgery (XSRF) 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/8ad2da09-6fce-4da5-b605-ddde79645657)
+* In my profile, I can see that the website does snippet deletes using the GET request formatting 
+* I can use this to my advantage to make the server think the user is requesting a snippet deletion (ie. XSRF) 
+
+
 
 
 ***
