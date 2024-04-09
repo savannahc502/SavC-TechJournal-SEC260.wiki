@@ -14,4 +14,4 @@ The three challenges for this section we will be doing are:
 * [Stored XSS](https://google-gruyere.appspot.com/part2#2__stored_xss)
 * [Stored XSS via HTML Attribute](https://google-gruyere.appspot.com/part2#2__stored_xss_via_html_attribute)
 
-1) Reflected XSS
+Reflected XSS
