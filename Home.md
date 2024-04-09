@@ -75,6 +75,8 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[PHP Shell Lab]]
 
+[[OWASP Top 10 Assignment]]
+
 # Week 11: XSS Activity
 
 [[Reflective and Stored XSS Class Activity]]
