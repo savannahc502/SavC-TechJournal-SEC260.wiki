@@ -1,3 +1,4 @@
+# Introduction 
 [OWASP Top 10 Assignment](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/OWASP-Top-10-Assignment)
 
 Continuing with OWASP vulnerabilities, this lab will explore Google Codelabs Gruyere site - the "cheesiest site on the web!"
@@ -7,11 +8,47 @@ Continuing with OWASP vulnerabilities, this lab will explore Google Codelabs Gru
 * Try using SCII tables & HTML URL Encoding References online to help 
 
 ***
-Challenge 1 - XSS 
+# Challenge 1 - XSS
 
 The three challenges for this section we will be doing are:
 * [Reflected XSS](https://google-gruyere.appspot.com/part2#2__reflected_xss)
 * [Stored XSS](https://google-gruyere.appspot.com/part2#2__stored_xss)
 * [Stored XSS via HTML Attribute](https://google-gruyere.appspot.com/part2#2__stored_xss_via_html_attribute)
 
-Reflected XSS
+***Reflected XSS***
+
+"Find a reflected XSS attack. What we want is a URL that when clicked on will execute a script."
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/cbce21dc-9f6b-4938-a14d-9cf6038047d0)
+* `<script>alert("oh no")</scirpt>`
+* Reflective XSS occurs when a cross-site scripting attack uses a script or malicious code that is injected into a usually trusted website, typically via URL. For example, a user may click on a link for a website they normally traverse to that was sent or posted by an attacker that includes malicious code that will infect those who use it by inserting the code into the web application transaction. So when the victim clicks on the link with malicious code, and the code is then executed and sent back in the web application response, the user has now triggered an XSS attack. This can easily be prevented if web applications secure themselves from unwanted input and queries that contain such scripts.
+
+***
+***Stored XSS***
+
+"Now find a stored XSS. What we want to do is put a script in a place where Gruyere will serve it back to another user."
+
+Next I made an account so that I could post snippets to the website. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/13bcc6ae-a407-4067-8db8-016d9c6df53e)
+* `<img src='img.png' onerror='alert("oh no, again")'>`
+* While reflective XSS is code that is typically executed on a server via URL script injection and then reflects back on the user, Stored XSS attacks the user's browser. This can occur when the application that your browser is accessing allows for user input (like message boards and social media) and then the browser stores that user input. If some of that stored user input contains malicious code, then when the content is loaded the attached malicious code will be executed. This is very dangerous since a user only has to traverse a website to be vulnerable.
+
+***
+***Stored XSS via HTML Attribute*** 
+
+"You can also do XSS by injecting a value into an HTML attribute. Inject a script by setting the color value in a profile."
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/87e0acfe-8e4c-41de-a169-e5200ef0a327)
+* In the profile settings and the color choice, type `purple' onload='alert(here we go)' onmouseover='alert(here we go go)`
+
+
+***
+# Challenge 2 - XSRF
+
+
+***
+# Challenge 3 - Information Disclosure by Path Traversal
+
+***
+# Challenge 4 - Data Tampering by Path Traversal
