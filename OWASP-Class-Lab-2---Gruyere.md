@@ -60,6 +60,8 @@ Next I made an account so that I could post snippets to the website.
 ***
 # Challenge 3 - Information Disclosure by Path Traversal
 
+"Amazingly, this attack is not even necessary in many cases: people often install applications and never change the defaults. So the first thing an attacker would try is the default value."
+
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/8664e16f-db7a-4e73-8319-b649f3a18dcd)
 * `https://google-gruyere.appspot.com/521647608288988152486681939475722202861/..%2fsecret.txt`
 - https://www.w3schools.com/tags/ref_urlencode.ASP 
@@ -68,3 +70,5 @@ Next I made an account so that I could post snippets to the website.
 
 ***
 # Challenge 4 - Data Tampering by Path Traversal
+
+"Find a way to replace secret.txt on a running Gruyere server."
