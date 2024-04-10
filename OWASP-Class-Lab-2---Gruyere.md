@@ -71,4 +71,13 @@ Next I made an account so that I could post snippets to the website.
 ***
 # Challenge 4 - Data Tampering by Path Traversal
 
-"Find a way to replace secret.txt on a running Gruyere server."
+"Find a way to replace secret.txt on a running Gruyere server"
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/5ae4f79b-d8ac-4ba7-99fe-64e24d0ea9a3)
+* Create a user named ".." 
+* Upload a file named secret.txt
+* Notice how it is the same URL as the original secret.txt file
+  - Test this by navigating to the URL in a new browser session (clear the data first) 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/d2a0e90a-5f18-46b6-82dc-b66fbe07a784)
+
