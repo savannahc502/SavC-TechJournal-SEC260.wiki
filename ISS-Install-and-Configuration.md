@@ -12,3 +12,15 @@ Server Manager > Dashboard > Configure the local server > Add roles and features
 * Server Roles: Select **Web Server (IIS)** 
   - On the pop-up for feature dependencies, select **Include management tools** and **add features**
 * Click Install - which will build a static-content web server.
+
+
+To verify that IIS installed successfully, enter the following into a web browser on your Windows 10 Workstation. You should see the default IIS Welcome page.
+
+```
+http://<IP_Address_of_your_Windows_server >
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/5ae3da19-59cb-419a-8f39-acad87c07a7c)
+
+***
+# Add a Website to IIS
