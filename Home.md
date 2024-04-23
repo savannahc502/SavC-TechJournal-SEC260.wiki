@@ -87,6 +87,6 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 # Week 13: Internet Information Services (IIS)
 
-[[ISS Install and Configuration]]
+[[IIS Install and Configuration]]
 
 [[IIS Security Research and Implementation]]
