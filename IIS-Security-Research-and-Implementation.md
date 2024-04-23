@@ -48,6 +48,28 @@ Resources:
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods  
 * https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/HTTP-methods
 
-Description of Request Filtering: 
-
 ## IIS Dynamic IP Restrictions
+
+Server Manager > Install Roles and Features > Server Roles > Web Server (IIS) > Web Server > Security > IP and Domain Restrictions. After installation:
+* Select your website within IIS Manager and click IP address and Domain Restrictions Icon.
+* Select the "Edit Dynamic Restriction Settings" in the right corner
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/8979aaca-01ca-498a-8984-489313b55539)
+* Select these options and save 
+* Restart the web page
+
+Set the Behavior for IIS when Denying IP Addresses
+* Select your website within IIS Manager and click IP address and Domain Restrictions Icon.
+* Select "Edit Features Settings..." 
+* Deny Action Type drop-down menu options: 
+  - Unauthorized: IIS will return an HTTP 401 response error code.
+  - Forbidden: IIS returns an HTTP 403 response error code.
+  - Not Found: IIS returns an HTTP 404 response error code..
+  - Abort: IIS will terminate the current HTTP connection.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/86a7785f-b32a-4bd0-bb26-760563e4f8fd)
+
+Resources:
+* https://www.xsofthost.com/help/setup-dynamic-ip-address-restrictions-anti-ddos-attack-iis8/ 
+
+## 
