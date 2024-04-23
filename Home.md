@@ -89,4 +89,4 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[ISS Install and Configuration]]
 
-[[ISS Security Research and Implementation]]
+[[IIS Security Research and Implementation]]
