@@ -90,3 +90,9 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[IIS Install and Configuration]]
 
 [[IIS Security Research and Implementation]]
+
+# Week 14: SQL Basics
+
+[[Install MySQL on PHP Server]]
+
+[[Create MySQL Database]]
