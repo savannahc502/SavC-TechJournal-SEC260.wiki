@@ -107,7 +107,7 @@ mysql> DELETE FROM cats WHERE name='Freya';
 # Adding or deleting a column from a table
 
 Use an ALTER TABLE...ADD statement to add a column. You can use, for example, an AFTERclause to specify the location of the new column:
-``
+```
 mysql> ALTER TABLE cats ADD gender CHAR(1) AFTER name;
 ```
 
