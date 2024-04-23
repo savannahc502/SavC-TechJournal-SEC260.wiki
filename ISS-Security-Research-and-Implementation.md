@@ -2,7 +2,7 @@
 These two labs required research into four security controls that could be implmented into ISS, and then actually implmenting them on our systems. 
 
 ***
-# Research
+# Original Research
 Four URLS that discuss how to secure the IIS web server:
 1. https://docs.delinea.com/online-help/secret-server/security-hardening/securing-iis-server/index.htm
 2. https://www.upguard.com/blog/10-steps-for-improving-iis-security
@@ -10,6 +10,8 @@ Four URLS that discuss how to secure the IIS web server:
 4. https://www.calcomsoftware.com/iis-10-hardening-6-configurations-changes-to-harden-iis-10-web-server
 5. https://www.xsofthost.com/help/setup-dynamic-ip-address-restrictions-anti-ddos-attack-iis8/
 
+***
+# Original Ideas 
 Four security controls that I will implement into my IIS web server in the next class lab:
 1. Prevent non HTTPS Connections: HTTPS uses SSL, which is much more secure than other protocols like HTTP. Users need to be redirected to HTTPS if they attempt to access any non-SSL resource.
 2. Restrict User Access: Make sure users only have read access (perhaps even disabling anonymous authentication, will check with professor about this)
@@ -18,3 +20,34 @@ Four security controls that I will implement into my IIS web server in the next 
 
 ***
 # Implementation
+
+Some of the ideas I decided to implement are different than the original four I picked out. This is because of ease of implementation/further reading I did into the resources I found. 
+
+## Request Filtering 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/f6cca56f-b5b0-4072-915f-8eeec13998a0)
+* Open up the webpage to edit and select the "Request Filtering" option. This is being done in IIS Manager 
+
+In the request filtering page, there are many options: File Name Extensions, Rules, Hidden Segments, URLs, HTTP Verbs, Headers, and Query Strings. All can provide different hardening settings. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/9da9bf4b-0200-4c9e-8cae-574fd793d33c)
+* In the "HTTP Verbs" section, select "Deny Verb" in the right Actions panel. 
+* Now, I can select certain verbs to be denied
+  - HTTP Verbs aka Methods  
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/be73056b-b583-422e-b2ab-efcb50150deb)
+* Exit and restart the webpage 
+* According to [TechTarget](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/HTTP-methods), the above methods are unsafe and should be blocked
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/2564f092-2117-41c2-85c7-2372e5e64372)
+* To test this, I temporarily blocked "GET" requests. Then, I re-enabled them. As you can see, this was successful. 
+
+Resources: 
+* https://learn.microsoft.com/en-us/iis/manage/configuring-security/configure-request-filtering-in-iis 
+* https://www.linkedin.com/advice/1/how-can-you-use-iis-request-filtering-block-hhzsf
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods  
+* https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/HTTP-methods
+
+Description of Request Filtering: 
+
+## 
