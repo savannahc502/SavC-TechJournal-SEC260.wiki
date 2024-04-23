@@ -75,14 +75,57 @@ INSERT INTO cats ( name, owner, birth) VALUES
   ( 'Patches', 'Charlie', '2015-05-15' );
 ```
 
-See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/d1950d3c-a973-4a29-943d-4cb5c399d768)
+* See [Literal Values](http://dev.mysql.com/doc/refman/5.7/en/literals.html) for how to write string, date, and other kinds of literals in MySQL.
 
 Retrieving records from a table. Use a SELECT statement, and “*” to match all columns:
 ```
 mysql> SELECT * FROM cats;
 ```
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/08de6c23-52e0-4a59-b91f-64ecabe35d2e)
+
 To select specific columns and rows by a certain condition using the WHERE clause:
 ```
 mysql> SELECT name FROM cats WHERE owner = 'Charlie';
 ```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/9bc4ce24-4eef-418e-99df-a6d3795c15f6)
+
+***
+# Deleting in Tables 
+
+Use a DELETE statement to delete a record from a table, specifying the criterion for deletion with the WHERE clause:
+```
+mysql> DELETE FROM cats WHERE name='Freya';
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/acc05713-7b23-430b-a76c-43b9f6121000)
+
+***
+# Adding or deleting a column from a table
+
+Use an ALTER TABLE...ADD statement to add a column. You can use, for example, an AFTERclause to specify the location of the new column:
+``
+mysql> ALTER TABLE cats ADD gender CHAR(1) AFTER name;
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/9be74ea1-d61f-400c-be46-63d10bdcca4d)
+
+***
+[SHOW CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) shows a [CREATE TABLE](http://dev.mysql.com/doc/refman/5.7/en/show-create-table.html) statement, which provides even more details on the table:
+```
+mysql> SHOW CREATE TABLE cats\G
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/2ba8d057-2b93-4001-8913-2fd6aaabf511)
+
+***
+Use ALTER TABLE...DROP to delete a column:
+```
+mysql> ALTER TABLE cats DROP gender;
+```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/ee89c26a-dccd-408f-b0b0-4ddd6afc954c)
+
