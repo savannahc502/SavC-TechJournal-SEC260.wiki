@@ -101,7 +101,12 @@ Select the below values for the new outbound rule, then click "Apply" on the rig
 * URL Rewrite page after the outbound rule is made 
 * Restart the page 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/281b7f72-1bac-47cd-ae75-5b39a996cd5f)
+* When I implement this rule, the server no longer wants to connect to IIS. It seems that this may be a compatibility issue with the very old IIS version we are running. On newer versions, this rule would work better. 
 
 Resources:
 * https://support.waters.com/KB_Inf/Other/WKB202501_How_to_disable_the_Server_HTTP_header_in_Microsoft_IIS
 * https://www.petefreitag.com/blog/iis-server-header/
+
+***
+## 
