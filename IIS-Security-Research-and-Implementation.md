@@ -24,7 +24,7 @@ Four security controls that I will implement into my IIS web server in the next 
 Some of the ideas I decided to implement are different than the original four I picked out. This is because of ease of implementation/further reading I did into the resources I found. 
 
 ***
-## Request Filtering 
+## Request Filtering: HTTP Verbs
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/f6cca56f-b5b0-4072-915f-8eeec13998a0)
 * Open up the webpage to edit and select the "Request Filtering" option. This is being done in IIS Manager 
@@ -109,4 +109,12 @@ Resources:
 * https://www.petefreitag.com/blog/iis-server-header/
 
 ***
-## 
+## Request Filtering: Query Strings 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/beca4106-31c2-461c-8d03-250d1fc8d74c)
+* XSS attacks can be conducted through URLs. However, using request filtering Query Strings, I can block strings commonly used in a scripting attack. 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/51eeb14e-f648-4885-b151-6874ad56e082)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/f77d895e-84db-4693-a34a-f4fc982227a7)
+* Now the test attack is blocked
