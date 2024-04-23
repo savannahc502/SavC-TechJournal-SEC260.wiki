@@ -50,4 +50,4 @@ Resources:
 
 Description of Request Filtering: 
 
-## 
+## IIS Dynamic IP Restrictions
