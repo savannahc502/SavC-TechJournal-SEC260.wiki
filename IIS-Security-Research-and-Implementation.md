@@ -23,6 +23,7 @@ Four security controls that I will implement into my IIS web server in the next 
 
 Some of the ideas I decided to implement are different than the original four I picked out. This is because of ease of implementation/further reading I did into the resources I found. 
 
+***
 ## Request Filtering 
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/f6cca56f-b5b0-4072-915f-8eeec13998a0)
@@ -48,6 +49,7 @@ Resources:
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods  
 * https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/HTTP-methods
 
+***
 ## IIS Dynamic IP Restrictions
 
 Server Manager > Install Roles and Features > Server Roles > Web Server (IIS) > Web Server > Security > IP and Domain Restrictions. After installation:
@@ -72,4 +74,34 @@ Set the Behavior for IIS when Denying IP Addresses
 Resources:
 * https://www.xsofthost.com/help/setup-dynamic-ip-address-restrictions-anti-ddos-attack-iis8/ 
 
-## 
+***
+## Removing Server Version Header
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/9022eb70-4c62-4ca8-ab24-58d14cb058b8)
+* Current Server header
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/743d938d-50db-45a1-a02c-f1f8455d5832)
+* Install Microsoft URL Rewrite Module with this link: https://learn.microsoft.com/en-us/exchange/plan-and-deploy/deployment-ref/ms-exch-setupreadiness-iisurlrewritenotinstalled?view=exchserver-2019 
+* After, the module should be available
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/d9427818-6f33-4ea3-bb1b-6c58958d3896)
+* Select "Add Rule(s)..." > Outbound Rules > Blank rule 
+
+Select the below values for the new outbound rule, then click "Apply" on the right panel: 
+* Precondition: <None>
+* Matching scope: Server Variable
+* Variable name: RESPONSE_Server
+* Variable value: Matches the Pattern
+* Using: Regular Expressions
+* Pattern: .*
+* Action type: Rewrite
+* Value: Whatever you want your server header to be.
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/4387218c-6e9e-420b-b35f-db23e5b3756d)
+* URL Rewrite page after the outbound rule is made 
+* Restart the page 
+
+
+Resources:
+* https://support.waters.com/KB_Inf/Other/WKB202501_How_to_disable_the_Server_HTTP_header_in_Microsoft_IIS
+* https://www.petefreitag.com/blog/iis-server-header/
