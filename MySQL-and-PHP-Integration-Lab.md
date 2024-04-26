@@ -163,4 +163,10 @@ if ($result->num_rows > 0) {
 
 ![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/d3e23ee4-0ddf-46e0-a87a-cfbf62c51a5a)
 
+Instead, let's revert back to the original code and input this vulnerability: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/dd2836ab-1845-405b-9adc-828d6c2cc33a)
+* `'OR '1'='1`
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/5d7366e4-fcba-4246-8986-0343d2966540)
 
