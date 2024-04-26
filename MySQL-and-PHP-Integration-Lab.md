@@ -127,3 +127,10 @@ if ($result->num_rows > 0) {
 ?>
 ```
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/e461e1cf-1b77-4f96-b748-e58459551aaf)
+
+***
+# Challenge 3 - SQL Injection
+
+The forms and scripts we have created are vulnerable to SQL injection! The challenge is to see if you can display all cat's birthdays (birthdate form) and/or records (owner form) using SQL injection.
+
