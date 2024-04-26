@@ -1,0 +1,86 @@
+# Lab Preparation 
+Check that httpd and mariadb are running: 
+```
+systemctl status httpd
+systemctl status mariadb
+```
+
+Connect to the mysql configuration and make sure the pets database is present:
+```
+mysql -u root -p
+mysql> SHOW DATABASES;
+```
+
+Create a new MySQL user that Apache/PHP will use to access the DB and then show the users:
+```
+CREATE USER 'apache_php'@'localhost' IDENTIFIED BY 'password';
+SELECT User, Host FROM mysql.user;
+```
+
+Give the new user privileges: 
+```
+GRANT ALL PRIVILEGES ON pets.* To 'apache_php'@'localhost' IDENTIFIED BY 'password';
+```
+
+Exit MySQL - and then log back in as your new user to verify the account works and can access the pets database:
+```
+mysql -u apache_php -p
+mysql> SHOW DATABASES;
+```
+
+***
+# Challenge 1 - Cat birthday lookup form and script
+
+For this challenge, you will create an html form to look up a cat's birthday from the 'pets' database.  To do this, you can create two files in your /var/www/html directory:
+* birthday.html: this file has the form that users can browse to and enter a cat's name
+* birthday.php: the php script that the birthday.html form calls and performs a query in the mysql database
+
+birthday.html:
+```
+<html>
+<body>
+<form action="birthday.php" method="post">
+Look up your cat's birthday! Silly bois </br>
+Cat's Name: <input type="text" name="name" id="name"></br>
+<input type="Submit">
+</form>
+</body>
+</html>
+```
+
+birthday.php:
+```
+<?php
+// Set the vars used for your DB connection, using new acct creds
+// Replace the values with your values below
+  $username="cyber";
+  $password="dog";
+  $database="pets";
+
+//Acquire the Cat's name from your html POST
+  $name=$_POST['name'];
+
+//Establish MySQL connection called $mysqli
+  $mysqli=new mysqli('localhost', $username, $password, $database);
+
+
+//Define your query - pay close attention to ' and "!
+  $query="SELECT * FROM cats WHERE name='".$name."'";
+
+//Run query - result is reurned as a resource id
+//If query has error, _LINE_ will print the error from mysql
+  $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
+
+
+//Resource id results must be iterpreted
+//This while loop will run thru the results row by row & echo name & birth fields
+if ($result->num_rows > 0) {
+  while($row=$result->fetch_assoc()) {
+  echo $row['name']."'s birthday is ".$row['birth']."</br>";
+  }
+  }
+  else {
+  echo 'NO RESULTS';
+  }
+?>
+```
