@@ -84,3 +84,6 @@ if ($result->num_rows > 0) {
   }
 ?>
 ```
+
+Go to a browser on your network and check it out! 
+
