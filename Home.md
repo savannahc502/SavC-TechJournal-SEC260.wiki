@@ -96,3 +96,10 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[Install MySQL on PHP Server]]
 
 [[Create MySQL Database]]
+
+[[MySQL and PHP Integration Lab]]
+
+[[MySQL Prepared Statements Lab]]
+
+Resources: 
+- [GitHub MySQL Cheat Sheet](https://gist.github.com/bradtraversy/c831baaad44343cc945e76c2e30927b3)
