@@ -87,3 +87,19 @@ if ($result->num_rows > 0) {
 
 Go to a browser on your network and check it out! 
 
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/1346194b-25a4-4cc9-8f37-e4a69352fa62)
+
+***
+# Challenge 2 - Form and script so owner can access their cat's record
+
+It is easiest to modify the birthday page/script for this challenge so make copies of birthday.html and birthday.php as owner.html and owner.php
+
+Modify owner.html so that the form asks for owner's last name and then calls owner.php
+* in addition to the text changes, update name="name" to name="owner" for the input box.
+
+
+Modify owner.php so it looks up and displays the cat record for that owner.
+* The POST parameter is now called "owner"
+* Update the echo line to have the different fields from the database display for the cat's record.
+* "</br>" adds a line break if you want them on different lines.
+
