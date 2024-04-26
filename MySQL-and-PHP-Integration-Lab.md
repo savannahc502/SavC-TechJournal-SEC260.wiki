@@ -144,7 +144,7 @@ The forms and scripts we have created are vulnerable to SQL injection! The chall
 
   $mysqli=new mysqli('localhost', $username, $password, $database);
 
-  $query="SELECT * FROM cats WHERE owner='".$name."' OR 1=1";  #This is the big change here. 
+  $query="SELECT * FROM cats WHERE owner='".$name."' OR 1=1";  //This is the big change here. 
 
   $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
 
