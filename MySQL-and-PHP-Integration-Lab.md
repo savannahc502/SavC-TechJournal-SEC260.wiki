@@ -134,3 +134,33 @@ if ($result->num_rows > 0) {
 
 The forms and scripts we have created are vulnerable to SQL injection! The challenge is to see if you can display all cat's birthdays (birthdate form) and/or records (owner form) using SQL injection.
 
+```
+<?php
+  $username="apache_php";
+  $password="password";
+  $database="pets";
+
+  $name=$_POST['owner'];
+
+  $mysqli=new mysqli('localhost', $username, $password, $database);
+
+  $query="SELECT * FROM cats WHERE owner='".$name."' OR 1=1";  #This is the big change here. 
+
+  $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
+
+if ($result->num_rows > 0) {
+  while($row=$result->fetch_assoc()) {
+  echo $row['name']."'s birthday is ".$row['birth']."</br>";
+  echo $row['name']."'s owner is ".$row['owner']."</br>";
+  }
+  }
+  else {
+  echo 'NO RESULTS';
+  }
+?>
+```
+* With that OR 1=1 line, now any input will show all records
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/d3e23ee4-0ddf-46e0-a87a-cfbf62c51a5a)
+
+
