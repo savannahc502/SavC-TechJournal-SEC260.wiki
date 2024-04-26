@@ -51,29 +51,18 @@ Cat's Name: <input type="text" name="name" id="name"></br>
 birthday.php:
 ```
 <?php
-// Set the vars used for your DB connection, using new acct creds
-// Replace the values with your values below
-  $username="cyber";
-  $password="dog";
+  $username="apache_php";
+  $password="password";
   $database="pets";
 
-//Acquire the Cat's name from your html POST
   $name=$_POST['name'];
 
-//Establish MySQL connection called $mysqli
   $mysqli=new mysqli('localhost', $username, $password, $database);
 
-
-//Define your query - pay close attention to ' and "!
   $query="SELECT * FROM cats WHERE name='".$name."'";
 
-//Run query - result is reurned as a resource id
-//If query has error, _LINE_ will print the error from mysql
   $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
 
-
-//Resource id results must be iterpreted
-//This while loop will run thru the results row by row & echo name & birth fields
 if ($result->num_rows > 0) {
   while($row=$result->fetch_assoc()) {
   echo $row['name']."'s birthday is ".$row['birth']."</br>";
@@ -96,10 +85,45 @@ It is easiest to modify the birthday page/script for this challenge so make copi
 
 Modify owner.html so that the form asks for owner's last name and then calls owner.php
 * in addition to the text changes, update name="name" to name="owner" for the input box.
-
+```
+<html>
+<body>
+<form action="owner.php" method="post">
+Look up your cat's birthday! Type in your name as the owner. </br>
+Owner's name: <input type="text" name="owner" id="name"></br>
+<input type="Submit">
+</form>
+</body>
+</html>
+```
 
 Modify owner.php so it looks up and displays the cat record for that owner.
 * The POST parameter is now called "owner"
 * Update the echo line to have the different fields from the database display for the cat's record.
 * "</br>" adds a line break if you want them on different lines.
+```
+<?php
+  $username="apache_php";
+  $password="password";
+  $database="pets";
+
+  $name=$_POST['owner'];
+
+  $mysqli=new mysqli('localhost', $username, $password, $database);
+
+  $query="SELECT * FROM cats WHERE owner='".$name."'";
+
+  $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
+
+if ($result->num_rows > 0) {
+  while($row=$result->fetch_assoc()) {
+  echo $row['name']."'s birthday is ".$row['birth']."</br>";
+  echo $row['name']."'s owner is ".$row['owner']."</br>";
+  }
+  }
+  else {
+  echo 'NO RESULTS';
+  }
+?>
+```
 
