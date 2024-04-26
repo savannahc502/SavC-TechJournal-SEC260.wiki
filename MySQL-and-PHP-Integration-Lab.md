@@ -111,7 +111,7 @@ Modify owner.php so it looks up and displays the cat record for that owner.
 
   $mysqli=new mysqli('localhost', $username, $password, $database);
 
-  $query="SELECT * FROM cats WHERE owner='".$name."'";
+  $query="SELECT * FROM cats WHERE owner='".$name."' or '"*"'";
 
   $result=$mysqli->query($query) or die($mysqli->error.__LINE__);
 
