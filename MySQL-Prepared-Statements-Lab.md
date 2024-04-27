@@ -49,3 +49,11 @@ Create birthday-sec.php using prepared statements:
   $mysqli->close();
 ?>
 ```
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/ff152b54-63ca-43a8-a6d6-e20c0fb3782d)
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/bc35e982-08ec-4ce8-a1c2-2af3687bbe3d)
+
+When I attempt the previous SQL injection of `'OR '1'='1`: 
+
+![image](https://github.com/savannahc502/SavC-TechJournal-SEC260/assets/113316987/335bfe9d-7fa9-4ed7-b382-9f35c96c1be8)
