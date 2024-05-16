@@ -4,7 +4,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [Class Notes Link (Private)](https://docs.google.com/document/d/1C0OU_0W3GuXr7HGvnfL_4J1Qwt9RCr5WGiJl6JoyGgM/edit?usp=sharing)
 
 ***
-# Week 1: Web Foundation
+## Week 1: Web Foundation
 
 [[HTTP Review and Web Foundation]]
 
@@ -12,7 +12,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Week 1 Reading: Overview of HTTP]]
 
-# Week 2: Web Resources
+## Week 2: Web Resources
 
 [[HTML Links and URL Lab]]
 
@@ -22,7 +22,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Telnet, NC, CURL and HTTP Lab]]
 
-# Week 3: GET and POST + TLS Handshake
+## Week 3: GET and POST + TLS Handshake
 
 [[GET & POST Capture Lab]]
 * [[Personal Notes: ChatGPT Answers the Difference between GET and POST]]
@@ -36,17 +36,17 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Week 3 Reading: Secure HTTP]]
 
-# Week 4: Certificates
+## Week 4: Certificates
 
 [[Certificate Authority Lab]]
 
-# Week 5: Hashes and Digital Certs
+## Week 5: Hashes and Digital Certs
 
 [[Configuring Apache for HTTPS Class Activity]]
 
 [[Decrypting TLS in Wireshark]]
 
-# Week 6: MiTM
+## Week 6: MiTM
 
 [[MiTM Proxy Class Activity]]
 
@@ -55,10 +55,10 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 [[Client and Server Side Input Validation]]
 * [[Data Validation Notes by Hannelore Sanokklis @Hsanokklis]]
 
-# Week 7: Hardening 
+## Week 7: Hardening 
 [[Basic Apache Hardening Lab]]
 
-# Week 8-9: Mod Security 
+## Week 8-9: Mod Security 
 
 [[Reg Expressions Tutorial Game Notes]]
 * [[Reg Expressions Puzzle Notes]]
@@ -69,7 +69,7 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[Apache Mod_Evasive Lab]]
 
-# Week 10: PHP Shell
+## Week 10: PHP Shell
 
 [[Quiz 2 Study Guide: Terms]]
 
@@ -77,21 +77,21 @@ Welcome to the SavC-TechJournal-SEC260 wiki! This chronicles my labs and notes f
 
 [[OWASP Top 10 Assignment]]
 
-# Week 11: XSS Activity
+## Week 11: XSS Activity
 
 [[Reflective and Stored XSS Class Activity]]
 
-# Week 12: XSS, XSRF and Path Traversal
+## Week 12: XSS, XSRF and Path Traversal
 
 [[OWASP Class Lab 2 - Gruyere]]
 
-# Week 13: Internet Information Services (IIS)
+## Week 13: Internet Information Services (IIS)
 
 [[IIS Install and Configuration]]
 
 [[IIS Security Research and Implementation]]
 
-# Week 14: SQL Basics
+## Week 14: SQL Basics
 
 [[Install MySQL on PHP Server]]
 
