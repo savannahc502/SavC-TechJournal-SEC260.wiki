@@ -3,7 +3,7 @@ Now that the MySQL database is installed and I have a LAMP stack configured (com
 
 ***
 # Basic Operations with MySQL
-Here are some basic operations with the MySQL server. SQL Statement Syntax Links to an external site. explains in detail the rich syntax and functionality of the SQL statements that are illustrated below.
+Here are some basic operations with the MySQL server. [SQL Statement Syntax](https://www.w3schools.com/sql/sql_syntax.asp) explains in detail the rich syntax and functionality of the SQL statements that are illustrated below.
 
 Log into your MySQL Server:
 ```
